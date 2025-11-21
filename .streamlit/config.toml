@@ -1,5 +1,5 @@
 [browser]
-serverAddress = '0.0.0.0'
+serverAddress = 'localhost'
 
 [global]
 dataFrameSerialization = "legacy"
